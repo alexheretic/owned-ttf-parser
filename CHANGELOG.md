@@ -1,3 +1,6 @@
+# 0.25.3
+* Add `PreParsedSubtables::face`.
+
 # 0.25.2
 * **Breaking**: Remove pub access to `PreParsedSubtables::face` as moving this then using the subtables is unsafe.
 * Add `PreParsedSubtables::into_face`.

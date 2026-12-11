@@ -35,6 +35,11 @@ pub struct PreParsedSubtables<'face, F> {
 }
 
 impl<'face, F> PreParsedSubtables<'face, F> {
+    /// Underlying face.
+    pub fn face(&self) -> &F {
+        &self.face
+    }
+
     /// Convert into underlying face dropping the parsed subtables.
     pub fn into_face(self) -> F {
         self.face
