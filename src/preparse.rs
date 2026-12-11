@@ -29,9 +29,16 @@ use ttf_parser::{cmap, kern, Face, GlyphId};
 #[derive(Clone)]
 pub struct PreParsedSubtables<'face, F> {
     /// Underlying face.
-    pub face: F,
+    pub(crate) face: F,
     // note must not be public as could be self-referencing
     pub(crate) subtables: FaceSubtables<'face>,
+}
+
+impl<'face, F> PreParsedSubtables<'face, F> {
+    /// Convert into underlying face dropping the parsed subtables.
+    pub fn into_face(self) -> F {
+        self.face
+    }
 }
 
 impl<'face> From<Face<'face>> for PreParsedSubtables<'face, Face<'face>> {

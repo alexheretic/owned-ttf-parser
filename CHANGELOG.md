@@ -1,8 +1,12 @@
-# 0.25.1
+# 0.25.2
+* **Breaking**: Remove pub access to `PreParsedSubtables::face` as moving this then using the subtables is unsafe.
+* Add `PreParsedSubtables::into_face`.
+
+# 0.25.1 (yanked)
 * Reduce size of published crate archive (148 KiB -> 9 KiB).
 * Update min _ttf-parser_ to `0.25.1`.
 
-# 0.25.0
+# 0.25.0 (yanked)
 * Update _ttf-parser_ to `0.25.0`, [changelog](https://github.com/RazrFalcon/ttf-parser/blob/master/CHANGELOG.md#0250---2024-10-04).
 
 # 0.24.0
