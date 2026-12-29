@@ -2,7 +2,7 @@ owned_ttf_parser
 [![crates.io](https://img.shields.io/crates/v/owned_ttf_parser.svg)](https://crates.io/crates/owned_ttf_parser)
 [![Documentation](https://docs.rs/owned_ttf_parser/badge.svg)](https://docs.rs/owned_ttf_parser)
 ================
-[ttf-parser](https://github.com/RazrFalcon/ttf-parser) plus support for owned data.
+[ttf-parser](https://github.com/harfbuzz/ttf-parser) plus support for owned data.
 
 Provides `OwnedFace`, `AsFaceRef` and re-exports `ttf_parser::*`.
 
